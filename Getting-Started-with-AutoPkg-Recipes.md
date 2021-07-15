@@ -2,7 +2,7 @@
 
 It is a sequence of repeatable steps defined in a YAML file (or historically an Apple Plist XML file) that are run by AutoPkg.
 
-Example: https://github.com/jgstew/jgstew-recipes/blob/main/WindowsUpdateCatalog/WindowsUpdateCatalog.download.recipe.yaml
+Example: [WindowsUpdateCatalog.download.recipe](../blob/main/WindowsUpdateCatalog/WindowsUpdateCatalog.download.recipe.yaml)
 
 ## What is the primary use case?
 
