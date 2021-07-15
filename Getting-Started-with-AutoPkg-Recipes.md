@@ -1,7 +1,7 @@
-What is an AutoPkg Recipe?
+# What is an AutoPkg Recipe?
 
 It is a sequence of repeatable steps defined in an Apple Plist XML file or a YAML file that are run by AutoPkg.
 
-What is the primary use case?
+# What is the primary use case?
 
 To determine if a new version of software has been released since the last run of the recipe, and if so, download it, process it, and import it into a software distribution system. Any software distribution system could be used, but there is existing support for the following: BigFix, Filewave, Jamf Pro, LANrev, Munki, SCCM, and more.
