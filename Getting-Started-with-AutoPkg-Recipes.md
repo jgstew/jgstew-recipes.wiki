@@ -2,8 +2,11 @@
 
 It is a sequence of repeatable steps defined in a YAML file (or historically an Apple Plist XML file) that are run by AutoPkg.
 
-### Example:
-- [WindowsUpdateCatalog.download.recipe](../blob/main/WindowsUpdateCatalog/WindowsUpdateCatalog.download.recipe.yaml)
+**Example:** [WindowsUpdateCatalog.download.recipe](../blob/main/WindowsUpdateCatalog/WindowsUpdateCatalog.download.recipe.yaml)
+
+Recipes can run another recipe automatically by declaring it as a parent recipe of the current recipe. This allows independent and shareable steps to be separated and maintained independently.
+
+**Example:** [WindowsUpdateCatalog.download.recipe](../blob/main/WindowsUpdateCatalog/WindowsUpdateCatalog.bigfix.recipe.yaml)
 
 ## What is the primary use case?
 
