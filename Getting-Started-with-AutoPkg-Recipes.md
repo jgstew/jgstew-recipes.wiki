@@ -6,7 +6,7 @@ It is a sequence of repeatable steps defined in a YAML file (or historically an 
 
 Recipes can run another recipe automatically by declaring it as a parent recipe of the current recipe. This allows independent and shareable steps to be separated and maintained independently.
 
-**Example:** [WindowsUpdateCatalog.download.recipe](../blob/main/WindowsUpdateCatalog/WindowsUpdateCatalog.bigfix.recipe.yaml)
+**Example:** [WindowsUpdateCatalog.bigfix.recipe](../blob/main/WindowsUpdateCatalog/WindowsUpdateCatalog.bigfix.recipe.yaml)
 
 ## What is the primary use case?
 
