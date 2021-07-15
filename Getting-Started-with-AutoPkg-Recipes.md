@@ -1,6 +1,6 @@
 ## What is an AutoPkg Recipe?
 
-It is a sequence of repeatable steps defined in an Apple Plist XML file or a YAML file that are run by AutoPkg.
+It is a sequence of repeatable steps defined in a YAML file (or historically an Apple Plist XML file) that are run by AutoPkg.
 
 ## What is the primary use case?
 
